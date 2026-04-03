@@ -1,0 +1,43 @@
+pidpdemo
+========
+
+pidpdemo is a small menu-driven demonstration front end for a PiDP-11
+or other 2.11BSD PDP-11 system.
+
+It provides:
+
+- short historical information pages
+- a system summary screen
+- a prime and pi demonstration
+- a small process demonstration
+- links to common BSD games when installed
+
+This subtree is intended to be included in the PiDP-11 source tree and
+built on the target system itself.
+
+Suggested install location on the BSD image:
+
+    /home/user/pidpdemo
+
+Build on 2.11BSD:
+
+    cd /home/user/src/pidpdemo
+    make
+
+Install on 2.11BSD:
+
+    make install
+
+Run:
+
+    /home/user/pidpdemo/pidpdemo -p -d /home/user/pidpdemo/pages
+
+Notes:
+
+- plain text mode is the default museum path
+- optional curses can be enabled manually by adjusting the Makefile
+- scripts/sysinfo.sh is required by the system summary entry
+- the page files under pages/ are part of the runtime package
+
+This package intentionally does not include the host-side telnet deploy
+wrappers from the main development repository.

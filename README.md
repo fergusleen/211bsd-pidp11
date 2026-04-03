@@ -60,6 +60,18 @@ There is an example CGI program in `/home/user/src/weather/`. It prints the outp
 
 You can see the web server with CGI in action (assuming my PiDP-11 is up and running 2.11BSD) at <http://chasecovello.ddns.net/>.
 
+### Optional demonstration menu
+
+This repository also includes an optional `pidpdemo/` subtree containing
+a small museum/demo menu for 2.11BSD.  It is intended to be built on the
+BSD target and installed under:
+
+    /home/user/pidpdemo
+
+The package contains its own `Makefile`, page files, and a small helper
+script used by the system summary screen.  See `pidpdemo/README` for
+build and install notes.
+
 ### Set up printing
 
 You can set up a print server on Raspberry Pi OS (or anywhere else, really), and then configure 2.11BSD `lpd` to send print jobs to the remote `lpd` server.
